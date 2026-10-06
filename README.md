@@ -148,4 +148,4 @@ Supported provider targets include Gemini, OpenAI, Anthropic, Groq, OpenRouter, 
 
 This repository intentionally excludes generated/runtime artifacts such as `data/`, `models/`, `tmp/`, `build/`, `dist/`, virtual environments, local databases, logs, model binaries, and video files. Release binaries should be attached to GitHub Releases, not committed to source control.
 
-Powered by Aetherion Labs
+Powered by [Aetherion Labs](https://aetherionlabs.qzz.io) and my [Portfolio](https://hammad986.dpdns.org)
