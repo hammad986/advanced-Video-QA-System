@@ -149,3 +149,7 @@ Supported provider targets include Gemini, OpenAI, Anthropic, Groq, OpenRouter, 
 This repository intentionally excludes generated/runtime artifacts such as `data/`, `models/`, `tmp/`, `build/`, `dist/`, virtual environments, local databases, logs, model binaries, and video files. Release binaries should be attached to GitHub Releases, not committed to source control.
 
 Powered by [Aetherion Labs](https://aetherionlabs.qzz.io) and my [Portfolio](https://hammad986.dpdns.org)
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
